@@ -1,0 +1,194 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+@plugin "@tailwindcss/typography";
+
+/* MerchantHQ Crisp Light Editorial Design System */
+
+@layer base {
+  :root {
+    --background: 80 20% 97%;
+    --foreground: 162 28% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 162 28% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 162 28% 12%;
+
+    --primary: 161 78% 24%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 161 68% 34%;
+
+    --secondary: 90 14% 94%;
+    --secondary-foreground: 162 28% 15%;
+
+    --muted: 90 14% 94%;
+    --muted-foreground: 162 10% 38%;
+
+    --accent: 161 78% 24%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 90 13% 87%;
+    --input: 90 13% 84%;
+    --ring: 161 78% 24%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 80 18% 99%;
+    --sidebar-foreground: 162 20% 22%;
+    --sidebar-primary: 161 78% 24%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 152 30% 94%;
+    --sidebar-accent-foreground: 161 78% 20%;
+    --sidebar-border: 90 13% 88%;
+    --sidebar-ring: 161 78% 24%;
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 210 40% 96%;
+
+    --card: 222 47% 9%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 222 47% 9%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 160 72% 42%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 160 72% 50%;
+
+    --secondary: 217 33% 14%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 217 33% 14%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 160 72% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 217 25% 18%;
+    --input: 217 25% 18%;
+    --ring: 160 72% 42%;
+
+    --sidebar-background: 222 47% 8%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-primary: 160 72% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217 33% 14%;
+    --sidebar-accent-foreground: 210 40% 96%;
+    --sidebar-border: 217 25% 18%;
+    --sidebar-ring: 160 72% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Lightweight 60fps multi-color aurora dock & viewport glow for Live AI control mode */
+  .live-aurora-bar {
+    position: relative;
+    background: linear-gradient(
+      90deg,
+      #14b8a6,
+      #38bdf8,
+      #818cf8,
+      #c084fc,
+      #2dd4bf,
+      #38bdf8
+    );
+    background-size: 300% 100%;
+    padding: 2px;
+    animation: live-aurora-slide 4.5s linear infinite;
+    box-shadow:
+      0 8px 28px rgba(56, 189, 248, 0.28),
+      0 0 24px rgba(168, 85, 247, 0.22);
+  }
+
+  .live-aurora-bar-inner {
+    background: rgba(14, 19, 27, 0.94);
+    border-radius: inherit;
+    width: 100%;
+  }
+
+  .live-aurora-bar-speaking {
+    animation-duration: 2.2s;
+    box-shadow:
+      0 8px 34px rgba(56, 189, 248, 0.42),
+      0 0 32px rgba(192, 132, 252, 0.36);
+  }
+
+  .live-screen-glow {
+    pointer-events: none;
+    border: 2px solid rgba(56, 189, 248, 0.42);
+    box-shadow:
+      inset 0 0 24px rgba(56, 189, 248, 0.16),
+      inset 0 0 40px rgba(168, 85, 247, 0.1);
+    animation: live-edge-pulse 3s ease-in-out infinite;
+    will-change: opacity;
+  }
+
+  .live-orb-aurora {
+    background:
+      radial-gradient(circle at 32% 28%, #99f6e4 0%, #2dd4bf 26%, #38bdf8 54%, #6366f1 80%, #1e1b4b 100%);
+    box-shadow:
+      0 0 42px rgba(45, 212, 191, 0.36),
+      0 0 72px rgba(129, 140, 248, 0.26);
+  }
+}
+
+@keyframes live-aurora-slide {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 300% 50%;
+  }
+}
+
+@keyframes live-edge-pulse {
+  0%, 100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}

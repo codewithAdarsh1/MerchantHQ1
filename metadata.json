@@ -1,0 +1,6 @@
+{
+  "name": "MerchantHQ",
+  "description": "AI-Powered Business Agents for Modern Entrepreneurs — automate sales, payments, inventory, accounts, and marketing.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,229 @@
+13/12/2026, 20:17:59
+messages
+▶
+▼
+{"object":"whatsapp_business_account","entry":[{"id":"1167518499257164","changes...
+Full payload:
+{
+"object": "whatsapp_business_account",
+"entry": [
+{
+"id": "1167518499257164",
+"changes": [
+{
+"value": {
+"messaging_product": "whatsapp",
+"metadata": {
+"display_phone_number": "15556358296",
+"phone_number_id": "1532664189931021"
+},
+"contacts": [
+{
+"profile": {
+"name": "lol"
+},
+"wa_id": "9779847260325",
+"user_id": "NP.2191685978386929",
+"country_code": "NP"
+}
+],
+"messages": [
+{
+"from": "9779847260325",
+"from_user_id": "NP.2191685978386929",
+"id": "wamid.HBgNOTc3OTg0NzI2MDMyNRUCABIYIEFDNUQxQjZCMkQwQUU2NjlGQjQzRjMxNzg3RTUwMDFBAA==",
+"timestamp": "1797172378",
+"text": {
+"body": "Hi"
+},
+"from_logical_id": "38796624187570",
+"type": "text",
+"internal_1p_only_data": {
+"account_context": {
+"waac_id": "1473235724400084",
+"cs_id": "1532664189931021",
+"account_context_type": "non_paid_messaging"
+}
+}
+}
+]
+},
+"field": "messages"
+}
+]
+}
+]
+}curl -i -X POST https://graph.facebook.com/v25.0/1532664189931021/messages
+-H 'Authorization: Bearer ' -H 'Content-Type: application/json'
+-d '{ "messaging_product": "whatsapp",
+"to": "",
+"type": "template",
+"template": { "name": "jaspers_market_order_confirmation_v1",
+"language": { "code": "en_US" },
+"components": [{ "type": "body", "parameters": [{ "type": "text", "text": "John Doe" }, { "type": "text", "text": "123456" }, { "type": "text", "text": "Dec 13, 2026" }] }] } }'curl -i -X POST https://graph.facebook.com/v25.0/1532664189931021/messages
+-H 'Authorization: Bearer ' -H 'Content-Type: application/json'
+-d '{ "messaging_product": "whatsapp",
+"to": "",
+"type": "template",
+"template": { "name": "jaspers_market_order_confirmation_v1",
+"language": { "code": "en_US" },
+"components": [{ "type": "body", "parameters": [{ "type": "text", "text": "John Doe" }, { "type": "text", "text": "123456" }, { "type": "text", "text": "Dec 13, 2026" }] }] } }'curl -i -X POST https://graph.facebook.com/v25.0/1532664189931021/messages
+-H 'Authorization: Bearer ' -H 'Content-Type: application/json'
+-d '{ "messaging_product": "whatsapp",
+"to": "",
+"type": "template",
+"template": { "name": "jaspers_market_order_confirmation_v1",
+"language": { "code": "en_US" },
+"components": [{ "type": "body", "parameters": [{ "type": "text", "text": "John Doe" }, { "type": "text", "text": "123456" }, { "type": "text", "text": "Dec 13, 2026" }] }] } }' Message is coming and we can also send the message from any number I think, but here in our website it is not working. So find some solution from the internet or do something.
+Gemini 4 Hydrogen
+Ran for 10m 21s
+
+Action history
+Thought for 12 seconds
+Searched the web
+Meta WhatsApp Cloud API webhook cannot reach localhost or auth protected preview URL free webhook forwarder solution
+Fetched 4 results.Sources include:portpreview.com, portpreview.com, ngrok.com and 1 more.
+Searched the web
+WhatsApp Cloud API (#131030) Recipient phone number not in allowed list test number how to fix
+Fetched 4 results.Sources include:n8n.io, betterlaneagency.com, odoo.com and 1 more.
+Ran command
+which cloudflared ngrok ssh curl node && node -v && env | grep -E 'APP_URL|PORT|NODE_ENV' || true
+/usr/bin/curl/usr/local/bin/node
+Thought for 14 seconds
+Ran command
+curl -sI -m 5 https://web.whatsapp.com | head -n 5 && npm view baileys version && npm view @whiskeysockets/baileys version && npm view qrcode version
+HTTP/1.1 200 Connection establishedHTTP/2 200 set-cookie: wa_ul=ffb488a7-7406-490b-a1ac-28588e4d0959; expires=Sat, 13-Mar-2027 14:37:56 GMT; Max-Age=7776000; path=/; domain=.web.whatsapp.com; secure; httponly; SameSite=Laxaccept-ch-lifetime: 48384007.2.17.2.11.5.4
+Thought for 3 seconds
+Ran command
+npm view @whiskeysockets/baileys dependencies && npm view baileys dependencies && npm view @types/qrcode version
+{  ws: '^8.21.0',  long: '^5.2.3',  pino: '^9.6',  libsignal: '^7.0.1',  'lru-cache': '^11.1.0',  '@hapi/boom': '^9.1.3',  'async-mutex': '^0.5.0',  'baileys-core': '^0.6.1',  protococktail: '^3.1058448691.0',  '@cacheable/node-cache': '^1.4.0'}{  ws: '^8.21.0',  long: '^5.2.3',  pino: '^9.6',  libsignal: '^7.0.1',  'lru-cache': '^11.1.0',  '@hapi/boom': '^9.1.3',  'async-mutex': '^0.5.0',  'baileys-core': '^0.6.1',  protococktail: '^3.1058448691.0',  '@cacheable/node-cache': '^1.4.0'}1.5.6
+Thought for 7 seconds
+Installed 4 packages
+Package @whiskeysockets/baileys
+Package qrcode
+Package @types/qrcode
+Package pino
+Read file
+Read 1 file: node_modules/@whiskeysockets/baileys/package.json from line 0 to line 123
+Ran command
+ls node_modules/@whiskeysockets/baileys/lib | head -n 30
+Defaultsindex.d.tsindex.jsSignalSocketTypesUtilsWABinaryWAMWAUSync
+Read file
+Read 1 file: node_modules/@whiskeysockets/baileys/lib/index.d.ts from line 0 to line 11
+Read file
+Read 1 file: server/social-runner.ts from line 0 to line 206
+Read file
+Read 1 file: server/whatsapp.ts
+Ran command
+grep -rnE 'DisconnectReason|useMultiFileAuthState|fetchLatestBaileysVersion|Browsers' node_modules/@whiskeysockets/baileys/lib/index.d.ts node_modules/@whiskeysockets/baileys/lib/Types/ node_modules/@whiskeysockets/baileys/lib/Utils/ | head -n 40
+node_modules/@whiskeysockets/baileys/lib/Types/index.js:22:export var DisconnectReason;node_modules/@whiskeysockets/baileys/lib/Types/index.js:23:(function (DisconnectReason) {node_modules/@whiskeysockets/baileys/lib/Types/index.js:24:    DisconnectReason[DisconnectReason["connectionClosed"] = 428] = "connectionClosed";node_modules/@whiskeysockets/baileys/lib/Types/index.js:30:    DisconnectReason[DisconnectReason["connectionLost"] = 408] = "connectionLost";node_modules/@whiskeysockets/baileys/lib/Types/index.js:32:    DisconnectReason[DisconnectReason["connectionReplaced"] = 440] = "connectionReplaced";node_modules/@whiskeysockets/baileys/lib/Types/index.js:33:    DisconnectReason[DisconnectReason["timedOut"] = 408] = "timedOut";node_modules/@whiskeysockets/baileys/lib/Types/index.js:40:    DisconnectReason[DisconnectReason["loggedOut"] = 401] = "loggedOut";node_modules/@whiskeysockets/baileys/lib/Types/index.js:46:    DisconnectReason[DisconnectReason["badSession"] = 500] = "badSession";node_modules/@whiskeysockets/baileys/lib/Types/index.js:47:    DisconnectReason[DisconnectReason["restartRequired"] = 515] = "restartRequired";node_modules/@whiskeysockets/baileys/lib/Types/index.js:48:    DisconnectReason[DisconnectReason["multideviceMismatch"] = 411] = "multideviceMismatch";node_modules/@whiskeysockets/baileys/lib/Types/index.js:49:    DisconnectReason[DisconnectReason["forbidden"] = 403] = "forbidden";node_modules/@whiskeysockets/baileys/lib/Types/index.js:50:    DisconnectReason[DisconnectReason["unavailableService"] = 503] = "unavailableService";node_modules/@whiskeysockets/baileys/lib/Types/index.js:51:})(DisconnectReason || (DisconnectReason = {}));node_modules/@whiskeysockets/baileys/lib/Types/Auth.d.ts:78: * per message with `useMultiFileAuthState`.node_modules/@whiskeysockets/baileys/lib/Types/index.d.ts:19:export type BrowsersMap = {node_modules/@whiskeysockets/baileys/lib/Types/index.d.ts:35:export declare enum DisconnectReason {node_modules/@whiskeysockets/baileys/lib/Types/Socket.d.ts:231:    /** the Boom status code of `error`, if any (see `DisconnectReason`) */node_modules/@whiskeysockets/baileys/lib/Utils/browser-utils.js:16:export const Browsers = {node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:5:import { DisconnectReason } from '../Types/index.js';node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:123:            statusCode: DisconnectReason.timedOut,node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:159:                    reject(lastDisconnect?.error || new Boom('Connection Closed', { statusCode: DisconnectReason.connectionClosed }));node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:180:export const fetchLatestBaileysVersion = async (options = {}) => {node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:272: * Maps a `<stream:error>` node to a Baileys `DisconnectReason`, following WhatsApp Webnode_modules/@whiskeysockets/baileys/lib/Utils/generics.js:291:            conflictNode.attrs.type === 'replaced' ? DisconnectReason.connectionReplaced : DisconnectReason.loggedOut;node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:296:            statusCode = DisconnectReason.loggedOut;node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:300:        statusCode = DisconnectReason.connectionLost;node_modules/@whiskeysockets/baileys/lib/Utils/generics.js:302:    if (statusCode === DisconnectReason.restartRequired) {node_modules/@whiskeysockets/baileys/lib/Utils/message-secret-store.js:29: * may rewrite: `:` `/` `\` (useMultiFileAuthState), Windows-reserved file namenode_modules/@whiskeysockets/baileys/lib/Utils/reconnect.js:1:import { DisconnectReason } from '../Types/index.js';node_modules/@whiskeysockets/baileys/lib/Utils/reconnect.js:4:    DisconnectReason.loggedOut,node_modules/@whiskeysockets/baileys/lib/Utils/reconnect.js:5:    DisconnectReason.forbidden,node_modules/@whiskeysockets/baileys/lib/Utils/reconnect.js:6:    DisconnectReason.connectionReplaced,node_modules/@whiskeysockets/baileys/lib/Utils/reconnect.js:7:    DisconnectReason.multideviceMismatchnode_modules/@whiskeysockets/baileys/lib/Utils/reconnect.js:19:    if (statusCode === DisconnectReason.restartRequired) {node_modules/@whiskeysockets/baileys/lib/Utils/use-multi-file-auth-state.js:8: * Error thrown by {@link useMultiFileAuthState} when a JSON file on disk isnode_modules/@whiskeysockets/baileys/lib/Utils/use-multi-file-auth-state.js:75:export const useMultiFileAuthState = async (folder) => {node_modules/@whiskeysockets/baileys/lib/Utils/use-sqlite-auth-state.js:7: * dependency; users who stick with `useMultiFileAuthState` (or supply theirnode_modules/@whiskeysockets/baileys/lib/Utils/use-sqlite-auth-state.js:39: * Why this and not `useMultiFileAuthState`?node_modules/@whiskeysockets/baileys/lib/Utils/use-sqlite-auth-state.js:52: * For migrating an existing on-disk `useMultiFileAuthState` folder to thisnode_modules/@whiskeysockets/baileys/lib/Utils/browser-utils.d.ts:1:import type { BrowsersMap } from '../Types/index.js';
+Failed to read file
+Thought for 5 seconds
+Read file
+Read 1 file: node_modules/@whiskeysockets/baileys/lib/Types/Socket.d.ts from line 0 to line 241
+Read file
+Read 1 file: node_modules/@whiskeysockets/baileys/lib/Utils/browser-utils.d.ts from line 0 to line 3
+Read file
+Read 1 file: server/evolution.ts from line 0 to line 564
+Thought for 12 seconds
+Read file
+Read 1 file: src/components/WhatsAppConnectDialog.tsx from line 869 to line 1007
+Read file
+Read 1 file: server.ts from line 4369 to line 4549
+Ran command
+grep -n 'remoteJidAlt\|participantAlt\|WAMessageKey' node_modules/@whiskeysockets/baileys/lib/Types/Message.d.ts || true
+30:    key: WAMessageKey;49:export type WAMessageKey = proto.IMessageKey & {50:    remoteJidAlt?: string;52:    participantAlt?: string;117:    edit?: WAMessageKey;167:        parent: WAMessageKey | WAMessage;201:    albumParentKey?: WAMessageKey;285:    pin: WAMessageKey;302:    delete: WAMessageKey;382:    sharedMessageKeys: WAMessageKey[];465:    key: WAMessageKey;468:    before: WAMessageKey | undefined;470:    after: WAMessageKey | undefined;473:    key: WAMessageKey;
+Thought for 14 seconds
+Read file
+Read 1 file: .gitignore from line 0 to line 10
+Thought for 4 seconds
+Read file
+Read 1 file: node_modules/@whiskeysockets/baileys/lib/Utils/index.d.ts from line 0 to line 31
+Read file
+Read 1 file: node_modules/@whiskeysockets/baileys/lib/Defaults/index.d.ts from line 0 to line 88
+Read file
+Read 1 file: node_modules/@whiskeysockets/baileys/lib/Utils/use-multi-file-auth-state.d.ts from line 0 to line 42
+Ran command
+grep -n -A 8 'downloadMediaMessage' node_modules/@whiskeysockets/baileys/lib/Utils/messages-media.d.ts
+Ran command
+grep -n -A 8 'downloadMediaMessage' node_modules/@whiskeysockets/baileys/lib/Utils/*.d.ts | head -n 20
+node_modules/@whiskeysockets/baileys/lib/Utils/messages.d.ts:87:export declare const downloadMediaMessage: <Type extends "buffer" | "stream">(message: WAMessage, type: Type, options: MediaDownloadOptions, ctx?: DownloadMediaMessageContext) => Promise<Type extends "buffer" ? Buffer<ArrayBufferLike> : Transform>;node_modules/@whiskeysockets/baileys/lib/Utils/messages.d.ts-88-/** Checks whether the given message is a media message; if it is returns the inner content */node_modules/@whiskeysockets/baileys/lib/Utils/messages.d.ts-89-export declare const assertMediaContent: (content: proto.IMessage | null | undefined) => proto.Message.IVideoMessage | proto.Message.IImageMessage | proto.Message.IAudioMessage | proto.Message.IDocumentMessage | proto.Message.IStickerMessage;node_modules/@whiskeysockets/baileys/lib/Utils/messages.d.ts-90-export {};
+Thought for 20 seconds
+Edited 1 file
+.gitignore
+Edited 1 file
+server/whatsapp-baileys.ts
+Thought for 7 seconds
+Edited 1 file
+server/social-runner.ts
+Read file
+Read 1 file: server.ts from line 1349 to line 1394
+Ran command
+grep -n 'evolution-webhook' server.ts
+3862:    `${resolveRequestOrigin(req)}/api/v1/whatsapp/evolution-webhook/${tenantId}`;5465:    "/whatsapp/evolution-webhook/:tenantId",5477:          req.headers["x-evolution-webhook-secret"] ||
+Read file
+Read 1 file: server.ts from line 5464 to line 5619
+Thought for 6 seconds
+Read file
+Read 1 file: server.ts from line 69 to line 99
+Read file
+Read 1 file: server.ts from line 3864 to line 3934
+Read file
+Read 1 file: server.ts from line 4374 to line 4469
+Thought for 13 seconds
+Edited 1 file
+server.ts
+Thought for 6 seconds
+Read file
+Read 1 file: src/components/WhatsAppConnectDialog.tsx from line 89 to line 129
+Read file
+Read 1 file: src/components/WhatsAppConnectDialog.tsx from line 869 to line 969
+Read file
+Read 1 file: src/components/WhatsAppConnectDialog.tsx from line 279 to line 329
+Thought for 13 seconds
+Edited 1 file
+src/components/WhatsAppConnectDialog.tsx
+Thought for 7 seconds
+Edited 1 file
+server/social.test.ts
+Ran command
+npx --yes tsx --test server/*.test.ts src/lib/*.test.ts
+<truncated 12371 bytes>
+--  duration_ms: 2.701068  type: 'test'  ...# Subtest: parseGroqSseLine extracts text deltas and ignores control eventsok 40 - parseGroqSseLine extracts text deltas and ignores control events  ---  duration_ms: 4.251342  type: 'test'  ...# Subtest: buildCommercialAdPosterSvg generates XML-safe SVG with embedded product photook 41 - buildCommercialAdPosterSvg generates XML-safe SVG with embedded product photo  ---  duration_ms: 2.999222  type: 'test'  ...# Subtest: formatOrdersCsv escapes commas and quotes properlyok 42 - formatOrdersCsv escapes commas and quotes properly  ---  duration_ms: 2.042587  type: 'test'  ...# Subtest: AppStore registers unique tenants, seeds workspace, and manages orders/postersok 43 - AppStore registers unique tenants, seeds workspace, and manages orders/posters  ---  duration_ms: 788.561256  type: 'test'  ...# Subtest: AppStore waitlist submission calculates queue position accuratelyok 44 - AppStore waitlist submission calculates queue position accurately  ---  duration_ms: 687.664602  type: 'test'  ...# Subtest: Express API routes handle registration, login, orders, posters, profile update, and admin checksok 45 - Express API routes handle registration, login, orders, posters, profile update, and admin checks  ---  duration_ms: 900.283223  type: 'test'  ...# Subtest: AppStore atomic disk persistence survives reload across instancesok 46 - AppStore atomic disk persistence survives reload across instances  ---  duration_ms: 733.494995  type: 'test'  ...# Subtest: parseCustomerIntentRuleBased extracts items, phone, location, and done confirmationok 47 - parseCustomerIntentRuleBased extracts items, phone, location, and done confirmation  ---  duration_ms: 813.171492  type: 'test'  ...# Subtest: evaluateRequestedItemsAgainstStock accepts available items, rejects out-of-stock items, and updates demandok 48 - evaluateRequestedItemsAgainstStock accepts available items, rejects out-of-stock items, and updates demand  ---  duration_ms: 646.471997  type: 'test'  ...# Subtest: computeStockSuggestions advises keep_more for out-of-stock high demand and keep_less for slow overstockok 49 - computeStockSuggestions advises keep_more for out-of-stock high demand and keep_less for slow overstock  ---  duration_ms: 590.255437  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# Subtest: WhatsApp Orders API flow rejects unavailable item, confirms on done with phone & location, deducts stock, and creates owner invoiceok 50 - WhatsApp Orders API flow rejects unavailable item, confirms on done with phone & location, deducts stock, and creates owner invoice  ---  duration_ms: 1760.527425  type: 'test'  ...# Subtest: WhatsApp cart edits, stock validation, suggest-reply, eSewa finalize, reopen, and thread delete work end-to-endok 51 - WhatsApp cart edits, stock validation, suggest-reply, eSewa finalize, reopen, and thread delete work end-to-end  ---  duration_ms: 389.034345  type: 'test'  ...# Subtest: parseCustomerIntentRuleBased preserves decimals, parses word quantities, converts g/ml units, and avoids forced combosok 52 - parseCustomerIntentRuleBased preserves decimals, parses word quantities, converts g/ml units, and avoids forced combos  ---  duration_ms: 602.130565  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# Subtest: API sells Good Day, Parle-G, and 1.5kg Rice independently even when combos exist and deducts decimal stock accuratelyok 53 - API sells Good Day, Parle-G, and 1.5kg Rice independently even when combos exist and deducts decimal stock accurately  ---  duration_ms: 436.039065  type: 'test'  ...# Subtest: validatePackQuantityAgainstSku enforces sealed packet combinations and rejects unsupported fractionsok 54 - validatePackQuantityAgainstSku enforces sealed packet combinations and rejects unsupported fractions  ---  duration_ms: 3.389984  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# Subtest: API rejects 250ml cooking oil with pack_size guidance without adding to cart or missed demand, while accepting 500ml and 1kg oilok 55 - API rejects 250ml cooking oil with pack_size guidance without adding to cart or missed demand, while accepting 500ml and 1kg oil  ---  duration_ms: 626.177075  type: 'test'  ...# Subtest: Gemini model selection routes WhatsApp/fast paths to flash-lite and cools down hydrogen on 429 quota errorsok 56 - Gemini model selection routes WhatsApp/fast paths to flash-lite and cools down hydrogen on 429 quota errors  ---  duration_ms: 1.062041  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# Subtest: WhatsApp customer order status lookup, self-service cancellation with restock, product image query, and customer analyticsok 57 - WhatsApp customer order status lookup, self-service cancellation with restock, product image query, and customer analytics  ---  duration_ms: 463.454727  type: 'test'  ...# Subtest: computeDashboardMetrics calculates revenue, valuation, and inventory health accuratelyok 58 - computeDashboardMetrics calculates revenue, valuation, and inventory health accurately  ---  duration_ms: 1.665568  type: 'test'  ...# Subtest: buildActionableRecommendations normalizes restock, marketing, clearance, and pending paymentsok 59 - buildActionableRecommendations normalizes restock, marketing, clearance, and pending payments  ---  duration_ms: 29.46309  type: 'test'  ...# Subtest: filterRecommendations filters by bucket and search query cleanlyok 60 - filterRecommendations filters by bucket and search query cleanly  ---  duration_ms: 0.595996  type: 'test'  ...# Subtest: buildTimeframeChartData and estimateStockCoverDays handle windows and zero stockok 61 - buildTimeframeChartData and estimateStockCoverDays handle windows and zero stock  ---  duration_ms: 0.30774  type: 'test'  ...# Subtest: selectTopRecommendations balances restock, marketing, and payments in top 3ok 62 - selectTopRecommendations balances restock, marketing, and payments in top 3  ---  duration_ms: 0.901256  type: 'test'  ...# Subtest: parseWhatsAppInline parses bold, italic, strikethrough, inline code, and monospace without breaking snake_caseok 63 - parseWhatsAppInline parses bold, italic, strikethrough, inline code, and monospace without breaking snake_case  ---  duration_ms: 2.031518  type: 'test'  ...# Subtest: parseWhatsAppBlocks handles bulleted lists (* and -), numbered lists, quotes, and fenced monospace blocksok 64 - parseWhatsAppBlocks handles bulleted lists (* and -), numbered lists, quotes, and fenced monospace blocks  ---  duration_ms: 1.184201  type: 'test'  ...# Subtest: applyWhatsAppInlineShortcut wraps double-clicked selection cleanly excluding trailing space and toggles back offok 65 - applyWhatsAppInlineShortcut wraps double-clicked selection cleanly excluding trailing space and toggles back off  ---  duration_ms: 0.470556  type: 'test'  ...# Subtest: applyWhatsAppLinePrefix toggles bullet, numbered, and quote prefixes across multi-line selectionsok 66 - applyWhatsAppLinePrefix toggles bullet, numbered, and quote prefixes across multi-line selections  ---  duration_ms: 1.410387  type: 'test'  ...1..66# tests 66# suites 0# pass 65# fail 1# cancelled 0# skipped 0# todo 0# duration_ms 27929.64798
+Built
+Ran quality control
+Ran command
+npx --yes tsx --test server/social.test.ts
+TAP version 13# Subtest: encryptSecret and decryptSecret roundtrip and tamper protectionok 1 - encryptSecret and decryptSecret roundtrip and tamper protection  ---  duration_ms: 3.075805  type: 'test'  ...# Subtest: OAuth state tokens are single-use and provider-scopedok 2 - OAuth state tokens are single-use and provider-scoped  ---  duration_ms: 1.214766  type: 'test'  ...# Subtest: social helper validators and Meta webhook HMAC verificationok 3 - social helper validators and Meta webhook HMAC verification  ---  duration_ms: 1.350635  type: 'test'  ...# Subtest: resolvePosterRasterBuffer converts SVG poster to valid PNG bufferok 4 - resolvePosterRasterBuffer converts SVG poster to valid PNG buffer  ---  duration_ms: 300.060209  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [whatsapp-cloud-reply] tenant=fe4aa454-ea59-4278-9659-4965c38eacb2 to=+9779800001122 failed: Meta Cloud API could not deliver reply.# Subtest: Social API routes, poster PNG endpoint, campaign scheduling, and free WhatsApp modesok 5 - Social API routes, poster PNG endpoint, campaign scheduling, and free WhatsApp modes  ---  duration_ms: 810.103864  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# Subtest: Public Storefront AI auto-reply takes website orders, syncs to WhatsApp inbox, and respects auto-reply toggleok 6 - Public Storefront AI auto-reply takes website orders, syncs to WhatsApp inbox, and respects auto-reply toggle  ---  duration_ms: 405.38661  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [whatsapp-cloud-reply] tenant=27064922-34bd-4b7a-8297-1685b4638574 to=+9779841223344 failed: (\#190) Your Meta WhatsApp access token expired (Meta test tokens expire every 24h). Generate a fresh token in Meta App → WhatsApp → API Setup and paste it under Edit keys.# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# Subtest: WhatsApp Cloud API universal webhook routing, diagnostics, interactive payloads, and test-reply error reportingok 7 - WhatsApp Cloud API universal webhook routing, diagnostics, interactive payloads, and test-reply error reporting  ---  duration_ms: 896.883126  type: 'test'  ...# Subtest: Built-in Baileys QR helpers normalize phone JIDs and extract inbound customer chats cleanlyok 8 - Built-in Baileys QR helpers normalize phone JIDs and extract inbound customer chats cleanly  ---  duration_ms: 1.127691  type: 'test'  ...1..8# tests 8# suites 0# pass 8# fail 0# cancelled 0# skipped 0# todo 0# duration_ms 4805.475549
+Ran command
+for f in server/*.test.ts src/lib/*.test.ts; do echo "=== $f ==="; npx --yes tsx --test "$f" >/dev/null || echo "FAILED: $f"; done
+=== server/business-intelligence.test.ts ====== server/business-profile.test.ts ====== server/campaign-helpers.test.ts ====== server/commerce-engine.test.ts ===FAILED: server/commerce-engine.test.ts=== server/evolution-accounting.test.ts ====== server/payment-workflow.test.ts ====== server/social.test.ts ====== server/store.test.ts ====== server/whatsapp-orders.test.ts ====== src/lib/growth-recommendations.test.ts ====== src/lib/whatsapp-format.test.ts ===
+Ran command
+npx --yes tsx --test server/commerce-engine.test.ts
+TAP version 13# Subtest: detectDishOrGoalIntent handles 'i need to cook the panner tika' with available ingredients and missing tomato noteok 1 - detectDishOrGoalIntent handles 'i need to cook the panner tika' with available ingredients and missing tomato note  ---  duration_ms: 464.955174  type: 'test'  ...# Subtest: parseCustomerIntentRuleBased handles cookoil typo and keeps ambiguous bare 'powder' unmatched for smart swapsok 2 - parseCustomerIntentRuleBased handles cookoil typo and keeps ambiguous bare 'powder' unmatched for smart swaps  ---  duration_ms: 465.030815  type: 'test'  ...# Subtest: buildCustomerPurchaseProfile & generateSmartRecommendations produce history favorites and powder swaps without overloadok 3 - buildCustomerPurchaseProfile & generateSmartRecommendations produce history favorites and powder swaps without overload  ---  duration_ms: 469.284741  type: 'test'  ...# Subtest: evaluatePersonalizedOffer enforces anti-frustration cooldown and computes real discount pricingok 4 - evaluatePersonalizedOffer enforces anti-frustration cooldown and computes real discount pricing  ---  duration_ms: 466.962183  type: 'test'  ...# Subtest: Full API flow: completed thread starts clean new order, suggests Paneer Tikka kit, confirms kit, applies offer, and deducts discount on invoiceok 5 - Full API flow: completed thread starts clean new order, suggests Paneer Tikka kit, confirms kit, applies offer, and deducts discount on invoice  ---  duration_ms: 3204.117264  type: 'test'  ...# Subtest: evaluatePersonalizedOffer respects owner-defined custom percent, fixed, and customer-scope rulesok 6 - evaluatePersonalizedOffer respects owner-defined custom percent, fixed, and customer-scope rules  ---  duration_ms: 0.641465  type: 'test'  ...# Subtest: API: owner-defined auto discount rule propagates from PATCH /auth/preferences to workspace offersok 7 - API: owner-defined auto discount rule propagates from PATCH /auth/preferences to workspace offers  ---  duration_ms: 2355.149523  type: 'test'  ...# Subtest: WhatsApp parser handles catalog inquiries, declines, greetings, additions, and removals accuratelyok 8 - WhatsApp parser handles catalog inquiries, declines, greetings, additions, and removals accurately  ---  duration_ms: 438.504457  type: 'test'  ...# Subtest: API: catalog inquiries, declined dish kits, greetings without recommendation spam, and text add/remove work naturallyok 9 - API: catalog inquiries, declined dish kits, greetings without recommendation spam, and text add/remove work naturally  ---  duration_ms: 14650.079904  type: 'test'  ...# Subtest: evaluatePersonalizedOffer returns null when discountsEnabled is false or cart is emptyok 10 - evaluatePersonalizedOffer returns null when discountsEnabled is false or cart is empty  ---  duration_ms: 436.126268  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# Subtest: API: disabling auto_discounts_enabled stops discounts, completed payment questions do not create duplicate invoices, and orders include items_summaryok 11 - API: disabling auto_discounts_enabled stops discounts, completed payment questions do not create duplicate invoices, and orders include items_summary  ---  duration_ms: 1252.566684  type: 'test'  ...1..11# tests 11# suites 0# pass 11# fail 0# cancelled 0# skipped 0# todo 0# duration_ms 26626.027252
+Read file
+Read 1 file: app/applet/server/commerce-engine.test.ts
+Read file
+Read 1 file: skills/system_skills/ultra_mode/SKILL.md from line 0 to line 294
+Read file
+Read 1 file: skills/system_skills/computer_use/SKILL.md from line 0 to line 290
+Failed to read file
+Ran command
+npx --yes tsx --test server/*.test.ts src/lib/*.test.ts
+<truncated 13280 bytes>
+ts text deltas and ignores control eventsok 40 - parseGroqSseLine extracts text deltas and ignores control events  ---  duration_ms: 3.084324  type: 'test'  ...# Subtest: buildCommercialAdPosterSvg generates XML-safe SVG with embedded product photook 41 - buildCommercialAdPosterSvg generates XML-safe SVG with embedded product photo  ---  duration_ms: 0.745911  type: 'test'  ...# Subtest: formatOrdersCsv escapes commas and quotes properlyok 42 - formatOrdersCsv escapes commas and quotes properly  ---  duration_ms: 0.417908  type: 'test'  ...# Subtest: AppStore registers unique tenants, seeds workspace, and manages orders/postersok 43 - AppStore registers unique tenants, seeds workspace, and manages orders/posters  ---  duration_ms: 606.678728  type: 'test'  ...# Subtest: AppStore waitlist submission calculates queue position accuratelyok 44 - AppStore waitlist submission calculates queue position accurately  ---  duration_ms: 521.100716  type: 'test'  ...# Subtest: Express API routes handle registration, login, orders, posters, profile update, and admin checksok 45 - Express API routes handle registration, login, orders, posters, profile update, and admin checks  ---  duration_ms: 562.187041  type: 'test'  ...# Subtest: AppStore atomic disk persistence survives reload across instancesok 46 - AppStore atomic disk persistence survives reload across instances  ---  duration_ms: 571.788637  type: 'test'  ...# Subtest: parseCustomerIntentRuleBased extracts items, phone, location, and done confirmationok 47 - parseCustomerIntentRuleBased extracts items, phone, location, and done confirmation  ---  duration_ms: 513.338465  type: 'test'  ...# Subtest: evaluateRequestedItemsAgainstStock accepts available items, rejects out-of-stock items, and updates demandok 48 - evaluateRequestedItemsAgainstStock accepts available items, rejects out-of-stock items, and updates demand  ---  duration_ms: 559.766875  type: 'test'  ...# Subtest: computeStockSuggestions advises keep_more for out-of-stock high demand and keep_less for slow overstockok 49 - computeStockSuggestions advises keep_more for out-of-stock high demand and keep_less for slow overstock  ---  duration_ms: 492.111978  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# Subtest: WhatsApp Orders API flow rejects unavailable item, confirms on done with phone & location, deducts stock, and creates owner invoiceok 50 - WhatsApp Orders API flow rejects unavailable item, confirms on done with phone & location, deducts stock, and creates owner invoice  ---  duration_ms: 570.655763  type: 'test'  ...# Subtest: WhatsApp cart edits, stock validation, suggest-reply, eSewa finalize, reopen, and thread delete work end-to-endok 51 - WhatsApp cart edits, stock validation, suggest-reply, eSewa finalize, reopen, and thread delete work end-to-end  ---  duration_ms: 311.335597  type: 'test'  ...# Subtest: parseCustomerIntentRuleBased preserves decimals, parses word quantities, converts g/ml units, and avoids forced combosok 52 - parseCustomerIntentRuleBased preserves decimals, parses word quantities, converts g/ml units, and avoids forced combos  ---  duration_ms: 489.499006  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# Subtest: API sells Good Day, Parle-G, and 1.5kg Rice independently even when combos exist and deducts decimal stock accuratelyok 53 - API sells Good Day, Parle-G, and 1.5kg Rice independently even when combos exist and deducts decimal stock accurately  ---  duration_ms: 351.289377  type: 'test'  ...# Subtest: validatePackQuantityAgainstSku enforces sealed packet combinations and rejects unsupported fractionsok 54 - validatePackQuantityAgainstSku enforces sealed packet combinations and rejects unsupported fractions  ---  duration_ms: 1.906337  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# Subtest: API rejects 250ml cooking oil with pack_size guidance without adding to cart or missed demand, while accepting 500ml and 1kg oilok 55 - API rejects 250ml cooking oil with pack_size guidance without adding to cart or missed demand, while accepting 500ml and 1kg oil  ---  duration_ms: 459.565124  type: 'test'  ...# Subtest: Gemini model selection routes WhatsApp/fast paths to flash-lite and cools down hydrogen on 429 quota errorsok 56 - Gemini model selection routes WhatsApp/fast paths to flash-lite and cools down hydrogen on 429 quota errors  ---  duration_ms: 1.107028  type: 'test'  ...# [gemini] parseWhatsAppCustomerMessage timed out/empty; using deterministic parser.# [gemini] generateWhatsAppOrderReply timed out/empty; using deterministic reply.# Subtest: WhatsApp customer order status lookup, self-service cancellation with restock, product image query, and customer analyticsok 57 - WhatsApp customer order status lookup, self-service cancellation with restock, product image query, and customer analytics  ---  duration_ms: 338.231807  type: 'test'  ...# Subtest: computeDashboardMetrics calculates revenue, valuation, and inventory health accuratelyok 58 - computeDashboardMetrics calculates revenue, valuation, and inventory health accurately  ---  duration_ms: 1.74826  type: 'test'  ...# Subtest: buildActionableRecommendations normalizes restock, marketing, clearance, and pending paymentsok 59 - buildActionableRecommendations normalizes restock, marketing, clearance, and pending payments  ---  duration_ms: 25.566533  type: 'test'  ...# Subtest: filterRecommendations filters by bucket and search query cleanlyok 60 - filterRecommendations filters by bucket and search query cleanly  ---  duration_ms: 0.540815  type: 'test'  ...# Subtest: buildTimeframeChartData and estimateStockCoverDays handle windows and zero stockok 61 - buildTimeframeChartData and estimateStockCoverDays handle windows and zero stock  ---  duration_ms: 0.269832  type: 'test'  ...# Subtest: selectTopRecommendations balances restock, marketing, and payments in top 3ok 62 - selectTopRecommendations balances restock, marketing, and payments in top 3  ---  duration_ms: 0.890736  type: 'test'  ...# Subtest: parseWhatsAppInline parses bold, italic, strikethrough, inline code, and monospace without breaking snake_caseok 63 - parseWhatsAppInline parses bold, italic, strikethrough, inline code, and monospace without breaking snake_case  ---  duration_ms: 1.710749  type: 'test'  ...# Subtest: parseWhatsAppBlocks handles bulleted lists (* and -), numbered lists, quotes, and fenced monospace blocksok 64 - parseWhatsAppBlocks handles bulleted lists (* and -), numbered lists, quotes, and fenced monospace blocks  ---  duration_ms: 1.137  type: 'test'  ...# Subtest: applyWhatsAppInlineShortcut wraps double-clicked selection cleanly excluding trailing space and toggles back offok 65 - applyWhatsAppInlineShortcut wraps double-clicked selection cleanly excluding trailing space and toggles back off  ---  duration_ms: 0.473542  type: 'test'  ...# Subtest: applyWhatsAppLinePrefix toggles bullet, numbered, and quote prefixes across multi-line selectionsok 66 - applyWhatsAppLinePrefix toggles bullet, numbered, and quote prefixes across multi-line selections  ---  duration_ms: 0.475521  type: 'test'  ...1..66# tests 66# suites 0# pass 66# fail 0# cancelled 0# skipped 0# todo 0# duration_ms 19750.70481
+Ran command
+git status -s
+fatal: not a git repository (or any of the parent directories): .git
+Read file
+Read 1 file: server/whatsapp-baileys.ts from line 0 to line 259
+Read file
+Read 1 file: src/components/WhatsAppConnectDialog.tsx from line 249 to line 449
+Built
+Ran quality control
+Read file
+Read 1 file: server/whatsapp-baileys.ts from line 260 to line 593
+Read file
+Read 1 file: src/components/WhatsAppConnectDialog.tsx from line 799 to line 1019
+Thought for 5 seconds
+Edited 1 file
